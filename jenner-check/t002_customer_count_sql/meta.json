@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "5a904ca5bad670889ec94f109b4ed2af89069da5",
+  "source_commit": "b5c3e0953b81f4fdf1a543e53cce86c3019c859d",
+  "tier": "real_data",
+  "notes": "Their Customer_Count.sql counts rows in a 'customers' table that lives in an external DB. Substitution: wrapped the count(*) select in PROC SQL and supplied an 8-row mock 'customers' table in autoexec. The count logic (count(*) from customers) is theirs, kept intact. Output: customer_count = 8. PROC SETINIT from the same file is not yet supported by Jenner so it was not bundled."
+}

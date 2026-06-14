@@ -1,0 +1,9 @@
+{
+  "_captured_at": "2026-06-14T12:01:11Z",
+  "_captured_run_id": "r_019ec60187887333b02d70fb5b6e96db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": ["NOTE: Wrote customers (8 rows, 3 columns).", "NOTE: PROC SQL statement used.", "NOTE: Read 8 rows from DATALINES."],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

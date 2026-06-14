@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sas_testing_data_null",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "f99233a6fe9eed1c71498a076f72590164779588",
+  "source_commit": "b5c3e0953b81f4fdf1a543e53cce86c3019c859d",
+  "tier": "real_data",
+  "notes": "Their SAS_Testing.sas verbatim — a 'data _null_; run;' sanity step that confirms the engine executes a DATA step. No data needed; only options obs=100 added in autoexec. Runs clean: 0 rows, 0 cols, no errors."
+}
